@@ -10,6 +10,13 @@ To repozytorium edukacyjne fikcyjnego sklepu z roślinami. Użytkownik ma doświ
 - Przygotowuj jeden mały krok naraz. Nie generuj wszystkich laboratoriów ani ich rozwiązań z wyprzedzeniem.
 - Kod i instrukcje dopasowuj do aktualnej dokumentacji narzędzi. Sprawdzaj warunki bezpłatnych kont przed ćwiczeniem zależnym od tych warunków.
 
+## Środowisko tego projektu
+
+- Domena Dev Store podana przez użytkownika: `e-commerce-learning-lab-store.myshopify.com`.
+- Motyw live odczytany przez użytkownika przez CLI: `Horizon`, ID `204110463353`. Przed kolejnymi operacjami na motywie live upewnij się, że nadal jest aktualny. Do podglądu używamy osobnego motywu development.
+- W komendach dla tego sklepu używaj tej domeny zamiast placeholderów. Domena nie jest sekretem.
+- Shopify CLI jest lokalną zależnością; uruchamiaj przez `npm run shopify -- …`.
+
 ## Tryb nauki
 
 - Wyjaśniaj po polsku, zachowując angielską terminologię branżową.

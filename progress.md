@@ -2,15 +2,16 @@
 
 ## Bieżące miejsce
 
-- **Etap:** 0 — warsztat, dane i sprawdzenie dostępu.
-- **Aktualne zadanie:** [połączenie Klaviyo z Shopify](labs/00-setup/klaviyo-shopify.md).
-- **Status:** użytkownik potwierdził połączenie Klaviyo z Shopify i status app embed „enabled”. Konfiguracja połączenia i dodatku potwierdzona relacją użytkownika; poprawność synchronizacji danych i pomiaru zdarzeń jeszcze niesprawdzona.
-- **Następny krok:** użytkownik odczytuje stan opcji synchronizacji subskrybentów ze sklepu do listy Klaviyo oraz profili Klaviyo do Shopify. Po tym zamykamy przegląd ustawień; testy na konkretnych danych wykonamy po przygotowaniu katalogu.
+- **Etap:** rozpoczęcie 1.1 — CLI; pozostałe punkty warsztatu z etapu 0 nadal otwarte.
+- **Aktualne zadanie:** [pobranie Horizon i podgląd przez CLI](labs/01-shopify/README.md).
+- **Status:** użytkownik przekazał wynik theme list: Horizon [live], ID 204110463353. Dostęp CLI i rozpoznanie aktywnego motywu potwierdzone. Codex przygotował pusty katalog shopify-theme i instrukcję pobrania oraz podglądu.
+- **Następny krok:** użytkownik pobiera wskazany motyw przez theme pull do shopify-theme, a po powodzeniu uruchamia theme dev i sprawdza stronę w przeglądarce. Pobranie i podgląd jeszcze niepotwierdzone.
 
 ## Profil startowy
 
 - HTML/CSS/JavaScript i frontend: doświadczenie wskazane w planie źródłowym.
 - Shopify — początek nauki: potwierdzony dostęp do sklepu i poprawne zastosowanie rozróżnienia Dev Dashboard / Shopify Admin.
+- Katalog: poprawne rozróżnienie produktu i wariantu oraz odczyt stanu magazynowego. SKU było nowym pojęciem; Codex podał definicję i przykłady.
 - Praktyka w Shopify, Liquid, Klaviyo, WordPress/WooCommerce, GA4/GTM, SEO/GSC, QA/Postman, SQL/BigQuery i n8n: do doprecyzowania przez użytkownika; nie zakładamy poziomu.
 
 ## Stan etapu 0
@@ -19,8 +20,8 @@
 | --- | --- | --- |
 | 0.1 — zasady i punkt startowy | Zasady zapisane przez Codexa | Użytkownik uzupełnia znajomość narzędzi |
 | 0.2 — Git i higiena repozytorium | Git na `main`, pierwszy commit materiałów Codexa: `752b691` | Samodzielny przegląd `.gitignore` |
-| 0.3 — dostęp do platform | Shopify, konto Klaviyo Free, połączenie obu platform i app embed enabled potwierdzone przez użytkownika | Odczyt ustawień synchronizacji, limity konkretnego konta oraz później połączenie motywu przez CLI |
-| 0.4 — fikcyjna marka i model danych | Propozycja marki w README | Uzgodnienie katalogu, wariantów, SKU i scenariuszy |
+| 0.3 — dostęp do platform | Konta, integracja, app embed enabled i stan obu opcji synchronizacji potwierdzone przez użytkownika | Limity konkretnego konta oraz później połączenie motywu przez CLI |
+| 0.4 — fikcyjna marka i model danych | Katalog 5 produktów / 7 wariantów przejrzany; rozróżnienie produktu i wariantu potwierdzone | Utrwalenie SKU przy imporcie; profile, zgody i scenariusze zamówień przy odpowiednich ćwiczeniach |
 | 0.5 — wynik etapu i następny krok | W toku | Podsumowanie po weryfikacji dostępu |
 
 ## Środowiska
@@ -30,9 +31,9 @@
 | Node.js | v22.22.3 — odczyt lokalny |
 | npm | 10.9.8 — odczyt lokalny |
 | Git | Lokalne repozytorium na gałęzi `main`, bez skonfigurowanego zdalnego repozytorium |
-| Shopify CLI | Nie znaleziono w PATH; nie instalowano |
-| Shopify Dev Store | Sklep w Stores oraz Products i Themes w jego Admin potwierdzone przez użytkownika; brak bezpośredniej inspekcji ustawień konta przez Codexa |
-| Klaviyo | Połączenie Shopify i app embed enabled potwierdzone przez użytkownika. Synchronizacja na konkretnych danych i tracking jeszcze niesprawdzone; limity konta Free nieprzekazane |
+| Shopify CLI | 5.2.1 lokalnie; wynik theme list przekazany przez użytkownika potwierdza dostęp do sklepu. Motyw live: Horizon, ID 204110463353 |
+| Shopify Dev Store | `e-commerce-learning-lab-store.myshopify.com` — domena podana przez użytkownika. Dostęp do Admin potwierdzony jego relacją |
+| Klaviyo | Połączenie i app embed enabled potwierdzone. Dopisywanie subskrybentów do listy i wysyłka profili do Shopify wyłączone według użytkownika. Synchronizacja danych i tracking jeszcze niesprawdzone; limity konta Free nieprzekazane |
 | Pozostałe narzędzia | Jeszcze niesprawdzane |
 
 ## Sesja — 4 grudnia 2026
@@ -118,3 +119,29 @@ Codex przygotował następny mały krok: włączenie dodatku w motywie i sprawdz
 ### App embed enabled
 
 Użytkownik potwierdził „jest enabled”. Kryterium włączenia dodatku zaliczone na podstawie relacji użytkownika. Codex uzupełnił instrukcję o odczyt dwóch opcji w Sync settings: przypisywania subskrybentów Shopify do listy Klaviyo i synchronizacji profili Klaviyo do Shopify. Wartości tych opcji nie zostały jeszcze przekazane; nie przypisujemy im domyślnego stanu.
+
+### Zakończenie przeglądu ustawień i przygotowanie katalogu
+
+Użytkownik potwierdził „obie wyłączone” dla dopisywania subskrybentów Shopify do listy Klaviyo oraz synchronizacji profili Klaviyo do Shopify. To zgodne z przyjętym zakresem. Nie oznacza wyłączenia całej integracji danych sklepu. Wrócimy do tych opcji przy listach i zgodach.
+
+Codex przygotował `sample-data/products.json` i opis modelu: 5 fikcyjnych produktów, 7 wariantów, stałe SKU, ceny w groszach PLN i stany magazynowe. To materiał startowy, nie import ani samodzielna praca użytkownika. Następne małe zadanie sprawdza rozumienie produktu i wariantu. Cały punkt 0.4 pozostaje otwarty; klientów, zgody i zamówienia przygotujemy przy właściwych ćwiczeniach.
+
+### Przegląd katalogu i przygotowanie Shopify CLI
+
+**Próba użytkownika:** poprawnie wskazał dwa warianty Monstery i niedostępność wyłącznie wariantu `EPI-M`. Zgłosił, że nie zna pojęcia SKU. Codex wyjaśnił Stock Keeping Unit jako wewnętrzny kod konkretnej pozycji, na przykładach `MON-S` i `MON-M`. Nie przypisujemy użytkownikowi samodzielnego wyjaśnienia SKU.
+
+**Przygotowanie Codexa:** lokalna instalacja oficjalnego `@shopify/cli` 5.2.1, przypięta wersja i lockfile, skrypt npm oraz instrukcja pierwszej próby CLI. Zwykła próba pobrania pakietu nie miała dostępu do registry.npmjs.org; ponowienie z wymaganym uprawnieniem powiodło się. Pierwsze uruchomienie `version` wymagało uprawnienia do utworzenia ustawień CLI w Library/Preferences; ponowienie potwierdziło wersję 5.2.1. Sprawdzono pomoc polecenia `theme list` i zgodność lokalnego Node.js z wymaganiami dokumentacji.
+
+**Zakres potwierdzenia:** instalacja i uruchomienie CLI działają. Logowanie, odczyt motywów, pobranie motywu i podgląd nadal są do wykonania. Nie instalowano CLI globalnie ani nie uruchamiano komend na zdalnym sklepie. Użytkownik wykonuje pierwsze połączenie samodzielnie w ramach 1.1.
+
+### Domena sklepu i przerwana próba logowania CLI
+
+Użytkownik podał `e-commerce-learning-lab-store.myshopify.com` i poprosił o zachowanie domeny do przyszłych komend. Codex zapisał ją w instrukcjach repozytorium i zastąpił placeholder w ćwiczeniu.
+
+Użytkownik zgłosił przypadkowe zamknięcie okna po uruchomieniu komendy oraz brak ponownego otwierania przeglądarki. Nie znamy jeszcze komunikatu terminala; nie rozstrzygamy, czy proces czeka, czy istnieje już sesja, czy występuje błąd. Sprawdzono lokalną pomoc `auth login` i `auth logout`, bez wykonywania tych operacji. Przygotowano instrukcję ponowienia logowania przez `auth login` i ręcznego użycia linku wyświetlonego przez CLI. Kolejnym dowodem będzie lista motywów albo konkretny komunikat błędu.
+
+### Lista motywów potwierdzona — Horizon
+
+Użytkownik przekazał wynik theme list dla właściwej domeny: Horizon [live], #204110463353. To potwierdza odczyt motywów przez CLI i zamyka wcześniejszą niepewność dotyczącą dostępu. Zaliczone oba kryteria pierwszej części 1.1.
+
+Codex sprawdził pomoc theme pull i theme dev w CLI 5.2.1, przygotował pusty katalog shopify-theme i polecenia do samodzielnego pobrania motywu oraz uruchomienia podglądu. Przy theme dev używamy domyślnego osobnego motywu development; nie wskazujemy ID live. Nie uruchomiono pobierania ani podglądu za użytkownika. Kolejne dowody: lokalne pliki motywu i otwarta strona podglądu.

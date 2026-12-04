@@ -1,0 +1,59 @@
+{
+  "dataset": "fictional-learning-data",
+  "brand": "Liść i Doniczka",
+  "currency": "PLN",
+  "products": [
+    {
+      "id": "plant-001",
+      "slug": "monstera",
+      "name": "Monstera",
+      "category": "Rośliny zielone",
+      "description": "Fikcyjny produkt do ćwiczeń z wariantami, koszykiem i analityką.",
+      "variants": [
+        { "sku": "MON-S", "size": "S", "price_grosz": 7900, "stock": 12 },
+        { "sku": "MON-M", "size": "M", "price_grosz": 11900, "stock": 5 }
+      ]
+    },
+    {
+      "id": "plant-002",
+      "slug": "epipremnum",
+      "name": "Epipremnum",
+      "category": "Rośliny wiszące",
+      "description": "Fikcyjny produkt do porównania ceny i stanu różnych wariantów.",
+      "variants": [
+        { "sku": "EPI-S", "size": "S", "price_grosz": 3900, "stock": 20 },
+        { "sku": "EPI-M", "size": "M", "price_grosz": 5900, "stock": 0 }
+      ]
+    },
+    {
+      "id": "plant-003",
+      "slug": "zamiokulkas",
+      "name": "Zamiokulkas",
+      "category": "Rośliny zielone",
+      "description": "Fikcyjny produkt z jedną pozycją magazynową.",
+      "variants": [
+        { "sku": "ZAM-M", "size": "M", "price_grosz": 6900, "stock": 8 }
+      ]
+    },
+    {
+      "id": "plant-004",
+      "slug": "sansewieria",
+      "name": "Sansewieria",
+      "category": "Rośliny zielone",
+      "description": "Fikcyjny produkt do ćwiczenia niedostępności w katalogu.",
+      "variants": [
+        { "sku": "SAN-M", "size": "M", "price_grosz": 4900, "stock": 0 }
+      ]
+    },
+    {
+      "id": "plant-005",
+      "slug": "fikus",
+      "name": "Fikus",
+      "category": "Rośliny zielone",
+      "description": "Fikcyjny produkt do ćwiczeń z koszykiem i zamówieniami.",
+      "variants": [
+        { "sku": "FIK-L", "size": "L", "price_grosz": 14900, "stock": 3 }
+      ]
+    }
+  ]
+}

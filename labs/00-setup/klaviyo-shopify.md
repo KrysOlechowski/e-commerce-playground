@@ -35,7 +35,7 @@ Jeśli instalacja wymaga płatnego planu lub pojawi się błąd dostępu, zanotu
 ## Kryteria zaliczenia
 
 - [x] W Klaviyo widzę połączenie z właściwym sklepem testowym i jego stan bez błędu autoryzacji — użytkownik potwierdził połączenie w rozmowie.
-- [ ] Potrafię opisać wybrane kierunki synchronizacji.
+- [x] Potrafię opisać wybrane kierunki synchronizacji — użytkownik potwierdził, że obie omawiane opcje są wyłączone.
 - [ ] Rozróżniam potwierdzenie połączenia od potwierdzenia synchronizacji danych i trackingu.
 
 ## Jak przedstawić wynik
@@ -63,6 +63,8 @@ W Klaviyo otwórz **Integrations → Shopify → Sync settings** i odczytaj:
 - **To Shopify:** stan opcji **Sync Klaviyo profiles to Shopify** — dotyczy przekazywania profili lub ich danych z Klaviyo do sklepu.
 
 Przekaż stan obu opcji (włączone/wyłączone). To sprawdzenie faktycznie zapisanych ustawień; nie zakładamy, że zalecane wcześniej wartości zostały zastosowane.
+
+**Wynik próby:** użytkownik potwierdził, że obie opcje są wyłączone. Przegląd podstawowej konfiguracji zakończony. Pozostaje późniejszy test synchronizacji i trackingu na konkretnych danych.
 
 ## Pytanie do omówienia po próbie
 

@@ -10,11 +10,15 @@ Codex przygotowuje warsztat i sprawdza wyniki. Ja wykonuję ćwiczenia, konfigur
 - [Postęp](progress.md) — aktualne zadanie, wyniki i następny krok.
 - [Zasady dla Codexa](AGENTS.md) — sposób współpracy i ograniczenia zakresu.
 - [Pierwsze zadanie](labs/00-setup/README.md) — dostęp do Shopify Dev Store.
+- [Shopify CLI — aktualne ćwiczenie](labs/01-shopify/README.md) — wyświetlenie motywów sklepu.
+- [Dane testowe](sample-data/README.md) — wspólny katalog i model wariantów.
 - [Szablon laboratorium](labs/_template.md) — do wykorzystania przy kolejnych modułach.
 
 ## Stan projektu
 
-Etap 0: przygotowanie warsztatu. Nie ma jeszcze kodu sklepu ani zależności do instalacji. Konta i dostęp do platform nie zostały potwierdzone. Szczegóły są w `progress.md`.
+Warsztat i podstawowa konfiguracja Shopify–Klaviyo są przygotowane. Dostęp do paneli potwierdził użytkownik. Rozpoczynamy ćwiczenie z CLI; kod motywu nie został jeszcze pobrany. Bieżący stan i otwarte części etapu 0 są w `progress.md`.
+
+Shopify CLI jest lokalną zależnością projektu. Do odtworzenia zależności służy `npm ci`; CLI uruchamiamy przez `npm run shopify -- …`. Projekt wymaga Node.js 22.12 lub nowszego.
 
 ## Dane i środowisko
 

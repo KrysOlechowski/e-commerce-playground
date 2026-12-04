@@ -1,0 +1,15 @@
+{
+  "name": "e-commerce-learning-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Edukacyjny warsztat Shopify, WooCommerce i integracji e-commerce",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "shopify": "shopify"
+  },
+  "devDependencies": {
+    "@shopify/cli": "5.2.1"
+  }
+}
