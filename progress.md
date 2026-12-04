@@ -3,9 +3,9 @@
 ## Bieżące miejsce
 
 - **Etap:** 0 — warsztat, dane i sprawdzenie dostępu.
-- **Aktualne zadanie:** [dostęp do Klaviyo i sprawdzenie planu](labs/00-setup/klaviyo-access.md).
-- **Status:** ćwiczenie Shopify zaliczone. Użytkownik potwierdził zalogowanie do Klaviyo i darmowy plan; limity jego bezpłatnego konta nie zostały jeszcze przekazane. Omawiamy liczenie profili i wysyłek na przykładzie płatnego planu.
-- **Następny krok:** dokończyć omówienie limitów i potwierdzić limity konta Free, następnie sprawdzić możliwość integracji Shopify. Sam dostęp do konta nie potwierdza synchronizacji.
+- **Aktualne zadanie:** [połączenie Klaviyo z Shopify](labs/00-setup/klaviyo-shopify.md).
+- **Status:** użytkownik potwierdził połączenie Klaviyo z Shopify i status app embed „enabled”. Konfiguracja połączenia i dodatku potwierdzona relacją użytkownika; poprawność synchronizacji danych i pomiaru zdarzeń jeszcze niesprawdzona.
+- **Następny krok:** użytkownik odczytuje stan opcji synchronizacji subskrybentów ze sklepu do listy Klaviyo oraz profili Klaviyo do Shopify. Po tym zamykamy przegląd ustawień; testy na konkretnych danych wykonamy po przygotowaniu katalogu.
 
 ## Profil startowy
 
@@ -19,7 +19,7 @@
 | --- | --- | --- |
 | 0.1 — zasady i punkt startowy | Zasady zapisane przez Codexa | Użytkownik uzupełnia znajomość narzędzi |
 | 0.2 — Git i higiena repozytorium | Git na `main`, pierwszy commit materiałów Codexa: `752b691` | Samodzielny przegląd `.gitignore` |
-| 0.3 — dostęp do platform | Shopify zaliczone; dostęp do Klaviyo i plan Free potwierdzone przez użytkownika | Limity konkretnego konta, możliwość integracji oraz połączenie motywu |
+| 0.3 — dostęp do platform | Shopify, konto Klaviyo Free, połączenie obu platform i app embed enabled potwierdzone przez użytkownika | Odczyt ustawień synchronizacji, limity konkretnego konta oraz później połączenie motywu przez CLI |
 | 0.4 — fikcyjna marka i model danych | Propozycja marki w README | Uzgodnienie katalogu, wariantów, SKU i scenariuszy |
 | 0.5 — wynik etapu i następny krok | W toku | Podsumowanie po weryfikacji dostępu |
 
@@ -32,7 +32,7 @@
 | Git | Lokalne repozytorium na gałęzi `main`, bez skonfigurowanego zdalnego repozytorium |
 | Shopify CLI | Nie znaleziono w PATH; nie instalowano |
 | Shopify Dev Store | Sklep w Stores oraz Products i Themes w jego Admin potwierdzone przez użytkownika; brak bezpośredniej inspekcji ustawień konta przez Codexa |
-| Klaviyo | Użytkownik potwierdził dostęp i darmowy plan; integracja Shopify oraz limity konkretnego konta jeszcze niepotwierdzone |
+| Klaviyo | Połączenie Shopify i app embed enabled potwierdzone przez użytkownika. Synchronizacja na konkretnych danych i tracking jeszcze niesprawdzone; limity konta Free nieprzekazane |
 | Pozostałe narzędzia | Jeszcze niesprawdzane |
 
 ## Sesja — 4 grudnia 2026
@@ -86,3 +86,35 @@ Na prośbę o sprawdzenie sklepu w Stores i sekcji Products oraz Online Store �
 Użytkownik potwierdził: „zalogowałem się i mam darmowy plan”. Zaliczone dwa kryteria dostępu na podstawie relacji użytkownika. Nie potwierdzono jeszcze limitów jego konta ani integracji. Podczas rejestracji pytał o użycie własnego projektu Nature Lens w polu Company website; dopuszczono ten adres tymczasowo, ze zmianą na adres sklepu później. Nie mamy potwierdzenia, jaki adres ostatecznie wpisał.
 
 Użytkownik zapytał, czy 5 000 miesięcznych wysyłek za 20 USD nie jest zbyt małym limitem dla sklepu z tysiącami użytkowników. Codex sprawdził cennik i zasady rozliczeń: próg Email za 20 USD obejmuje 500 aktywnych profili i 5 000 wysyłek; większe bazy mają wyższe progi. Omawiane pojęcia: odwiedzający sklep, aktywny profil rozliczeniowy, kampania i pojedyncza wysyłka. To wyjaśnienie modelu kosztów, bez zakupu planu.
+
+### Powrót do konfiguracji — integracja Shopify
+
+Po omówieniu alternatyw użytkownik wrócił do ćwiczenia i potwierdził: jest na dashboardzie Klaviyo, integracji Shopify jeszcze nie klikał. Codex przygotował `labs/00-setup/klaviyo-shopify.md` na podstawie aktualnej dokumentacji. Zadanie obejmuje instalację i autoryzację połączenia; app embed, tracking oraz weryfikacja rzeczywistych danych integracji pozostają do kolejnych ćwiczeń.
+
+**Decyzja ćwiczeniowa:** najpierw obserwujemy dane przychodzące z Shopify. Synchronizacja profili do Shopify oraz przypisywanie subskrybentów do list pozostają wyłączone na tym kroku; omówimy je przy profilach i zgodach. Nie utworzono ani nie zatwierdzono żadnego połączenia za użytkownika.
+
+**Następne działanie:** użytkownik wykonuje instrukcję i przekazuje stan integracji lub dokładny komunikat blokady. Nie oznaczamy punktu 0.3 jako ukończonego.
+
+### Ekran weryfikacji tożsamości przy próbie instalacji
+
+**Próba użytkownika:** Shopify → Install w Klaviyo przekierowało do admin.shopify.com z komunikatem „Verify your identity. Keep your account secure by verifying your identity with Stripe, our trusted payments partner.”
+
+**Weryfikacja dokumentacji:** Shopify opisuje weryfikację tożsamości partnera, obejmującą dokument i selfie, przy niektórych działaniach. Artykuł wymienia żądania dostępu współpracownika i klucze Catalog API, więc nie dowodzi, że ten ekran jest obowiązkowym etapem instalacji Klaviyo we własnym Dev Store. Źródło: https://help.shopify.com/en/partners/manage-account/verifying-your-identity.
+
+**Stan:** przyczyna i kontekst ekranu do wyjaśnienia. Nie potwierdzono weryfikacji tożsamości, zakupu, konfiguracji płatności ani zainstalowania aplikacji. Następny krok to podanie przez użytkownika samej ścieżki adresu (bez parametrów/tokenów) i nazw przycisków. Nie prosimy o dokumenty ani selfie w rozmowie.
+
+### Potwierdzenie wymogu instalacji aplikacji
+
+Użytkownik przekazał pełniejszy komunikat „Identity verification required”, który wprost wymaga weryfikacji użytkownika lub właściciela organizacji posiadającej sklep, aby instalować zewnętrzne aplikacje na development store. To rozstrzyga wcześniejszą niepewność; nie potrzebujemy już ścieżki adresu do rozpoznania przyczyny. Wymóg wynika z komunikatu Shopify w tym środowisku, nie z ograniczeń darmowego planu Klaviyo.
+
+Codex uzupełnił instrukcję o ten warunek. Weryfikacja dokumentu i selfie pozostaje czynnością użytkownika poza rozmową. Nie potwierdzono jej wykonania ani instalacji aplikacji. Jeżeli użytkownik rezygnuje z weryfikacji, integracja pozostaje niezaliczona, a nauka może trwać w dostępnym zakresie na fikcyjnych danych.
+
+### Połączenie Shopify potwierdzone — app embed wyłączony
+
+Użytkownik zgłosił: „mam już połączenie z shopify” i przekazał komunikat o wyłączonym Klaviyo app embed oraz konieczności zapisania zmiany w Shopify theme editor. Zaliczone kryterium połączenia na podstawie relacji użytkownika. Nie wnioskujemy z tego, jakie czynności dotyczące tożsamości wykonał; nie zapisujemy dokumentów ani danych weryfikacyjnych.
+
+Codex przygotował następny mały krok: włączenie dodatku w motywie i sprawdzenie zielonego statusu w Klaviyo. Źródło: https://help.klaviyo.com/hc/en-us/articles/4425956184731. Sam zielony status nie będzie jeszcze dowodem poprawnego pomiaru zdarzeń ani synchronizacji zamówień.
+
+### App embed enabled
+
+Użytkownik potwierdził „jest enabled”. Kryterium włączenia dodatku zaliczone na podstawie relacji użytkownika. Codex uzupełnił instrukcję o odczyt dwóch opcji w Sync settings: przypisywania subskrybentów Shopify do listy Klaviyo i synchronizacji profili Klaviyo do Shopify. Wartości tych opcji nie zostały jeszcze przekazane; nie przypisujemy im domyślnego stanu.
