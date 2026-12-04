@@ -1,0 +1,8 @@
+URL handle,Title,Description,Vendor,Type,Tags,Published on online store,Status,Option1 name,Option1 value,SKU,Price,Inventory tracker,Inventory quantity,Continue selling when out of stock,Fulfillment service,Requires shipping,Charge tax
+monstera,Monstera,"Fikcyjny produkt do ćwiczeń z wariantami, koszykiem i analityką.",Liść i Doniczka,Rośliny zielone,learning-lab,true,active,Rozmiar,S,MON-S,79.00,shopify,12,deny,manual,true,true
+monstera,,,,,,,,Rozmiar,M,MON-M,119.00,shopify,5,deny,manual,true,true
+epipremnum,Epipremnum,Fikcyjny produkt do porównania ceny i stanu różnych wariantów.,Liść i Doniczka,Rośliny wiszące,learning-lab,true,active,Rozmiar,S,EPI-S,39.00,shopify,20,deny,manual,true,true
+epipremnum,,,,,,,,Rozmiar,M,EPI-M,59.00,shopify,0,deny,manual,true,true
+zamiokulkas,Zamiokulkas,Fikcyjny produkt z jedną pozycją magazynową.,Liść i Doniczka,Rośliny zielone,learning-lab,true,active,Rozmiar,M,ZAM-M,69.00,shopify,8,deny,manual,true,true
+sansewieria,Sansewieria,Fikcyjny produkt do ćwiczenia niedostępności w katalogu.,Liść i Doniczka,Rośliny zielone,learning-lab,true,active,Rozmiar,M,SAN-M,49.00,shopify,0,deny,manual,true,true
+fikus,Fikus,Fikcyjny produkt do ćwiczeń z koszykiem i zamówieniami.,Liść i Doniczka,Rośliny zielone,learning-lab,true,active,Rozmiar,L,FIK-L,149.00,shopify,3,deny,manual,true,true

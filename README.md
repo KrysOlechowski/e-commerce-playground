@@ -16,7 +16,7 @@ Codex przygotowuje warsztat i sprawdza wyniki. Ja wykonuję ćwiczenia, konfigur
 
 ## Stan projektu
 
-Warsztat i podstawowa konfiguracja Shopify–Klaviyo są przygotowane. Dostęp do paneli potwierdził użytkownik. Rozpoczynamy ćwiczenie z CLI; kod motywu nie został jeszcze pobrany. Bieżący stan i otwarte części etapu 0 są w `progress.md`.
+Warsztat i podstawowa konfiguracja Shopify–Klaviyo są przygotowane. Kod Horizon jest w `shopify-theme/`, a użytkownik potwierdził działający podgląd CLI. Aktualne ćwiczenie to [import katalogu produktów](labs/01-shopify/catalog-import.md). Bieżący stan i otwarte części etapu 0 są w `progress.md`.
 
 Shopify CLI jest lokalną zależnością projektu. Do odtworzenia zależności służy `npm ci`; CLI uruchamiamy przez `npm run shopify -- …`. Projekt wymaga Node.js 22.12 lub nowszego.
 

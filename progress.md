@@ -2,10 +2,10 @@
 
 ## Bieżące miejsce
 
-- **Etap:** rozpoczęcie 1.1 — CLI; pozostałe punkty warsztatu z etapu 0 nadal otwarte.
-- **Aktualne zadanie:** [pobranie Horizon i podgląd przez CLI](labs/01-shopify/README.md).
-- **Status:** użytkownik przekazał wynik theme list: Horizon [live], ID 204110463353. Dostęp CLI i rozpoznanie aktywnego motywu potwierdzone. Codex przygotował pusty katalog shopify-theme i instrukcję pobrania oraz podglądu.
-- **Następny krok:** użytkownik pobiera wskazany motyw przez theme pull do shopify-theme, a po powodzeniu uruchamia theme dev i sprawdza stronę w przeglądarce. Pobranie i podgląd jeszcze niepotwierdzone.
+- **Etap:** 1.2a — katalog; praktyczna część 1.1 ukończona. Pozostałe punkty warsztatu z etapu 0 nadal otwarte.
+- **Aktualne zadanie:** [import katalogu Shopify](labs/01-shopify/catalog-import.md).
+- **Status:** użytkownik potwierdził import 5 produktów, ceny Monstery 79 i 119 zł oraz brak możliwości dodania EPI-M do koszyka. Zapytał, dlaczego lokalny podgląd pokazuje nowo zaimportowane produkty. Pozostałe SKU, stany i dodawanie dostępnego wariantu S nie zostały jeszcze potwierdzone.
+- **Następny krok:** wyjaśnienie relacji podglądu i danych Shopify przekazane. Użytkownik testuje EPI-S: dodanie do koszyka, rozmiar S, cena jednostkowa 39 zł i kwota pozycji dla 2 sztuk 78 zł przed rabatami i dostawą. Potem usuwa pozycję; kolejnym tematem będą kolekcje produktów.
 
 ## Profil startowy
 
@@ -20,7 +20,7 @@
 | --- | --- | --- |
 | 0.1 — zasady i punkt startowy | Zasady zapisane przez Codexa | Użytkownik uzupełnia znajomość narzędzi |
 | 0.2 — Git i higiena repozytorium | Git na `main`, pierwszy commit materiałów Codexa: `752b691` | Samodzielny przegląd `.gitignore` |
-| 0.3 — dostęp do platform | Konta, integracja, app embed enabled i stan obu opcji synchronizacji potwierdzone przez użytkownika | Limity konkretnego konta oraz później połączenie motywu przez CLI |
+| 0.3 — dostęp do platform | Konta, integracja, app embed, ustawienia synchronizacji oraz połączenie motywu i podgląd CLI potwierdzone | Limity konkretnego konta pozostają nieprzekazane; testy danych integracji wykonamy w laboratorium Klaviyo |
 | 0.4 — fikcyjna marka i model danych | Katalog 5 produktów / 7 wariantów przejrzany; rozróżnienie produktu i wariantu potwierdzone | Utrwalenie SKU przy imporcie; profile, zgody i scenariusze zamówień przy odpowiednich ćwiczeniach |
 | 0.5 — wynik etapu i następny krok | W toku | Podsumowanie po weryfikacji dostępu |
 
@@ -31,7 +31,7 @@
 | Node.js | v22.22.3 — odczyt lokalny |
 | npm | 10.9.8 — odczyt lokalny |
 | Git | Lokalne repozytorium na gałęzi `main`, bez skonfigurowanego zdalnego repozytorium |
-| Shopify CLI | 5.2.1 lokalnie; wynik theme list przekazany przez użytkownika potwierdza dostęp do sklepu. Motyw live: Horizon, ID 204110463353 |
+| Shopify CLI | 5.2.1; lista motywów i podgląd potwierdzone przez użytkownika. Lokalnie obecny Horizon 4.5.0; motyw live wskazany wcześniej jako 204110463353 |
 | Shopify Dev Store | `e-commerce-learning-lab-store.myshopify.com` — domena podana przez użytkownika. Dostęp do Admin potwierdzony jego relacją |
 | Klaviyo | Połączenie i app embed enabled potwierdzone. Dopisywanie subskrybentów do listy i wysyłka profili do Shopify wyłączone według użytkownika. Synchronizacja danych i tracking jeszcze niesprawdzone; limity konta Free nieprzekazane |
 | Pozostałe narzędzia | Jeszcze niesprawdzane |

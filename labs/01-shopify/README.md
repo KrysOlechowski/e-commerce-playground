@@ -60,12 +60,22 @@ Do podglądu używamy komendy powyżej, bez wskazywania ID motywu live i bez `--
 
 ### Kryteria i wynik
 
-- [ ] Pobranie zakończyło się powodzeniem; w repozytorium są pliki Horizon.
-- [ ] Podgląd z `theme dev` otwiera sklep w przeglądarce.
+- [x] Pobranie zakończyło się powodzeniem; w repozytorium są pliki Horizon — obecność i metadata potwierdzone lokalnie przez Codexa.
+- [x] Podgląd z `theme dev` otwiera sklep w przeglądarce — potwierdzenie użytkownika.
 
 Napisz, czy oba kroki się udały. Jeżeli wystąpi błąd, przekaż jego treść. Pliki konfiguracyjne motywu przejrzymy przed commitem, a własną zmianę Liquid wykonamy w oddzielnym ćwiczeniu.
 
 Źródła: [theme pull](https://shopify.dev/docs/api/shopify-cli/theme/theme-pull), pomoc `theme dev --help` sprawdzona lokalnie w CLI 5.2.1 i [CLI do pracy z motywami](https://shopify.dev/docs/storefronts/themes/tools/cli).
+
+**Następne ćwiczenie:** [import katalogu 1.2a](catalog-import.md). Praktyczna część 1.1 ukończona; rozumienie relacji kodu i danych sprawdzimy przy imporcie.
+
+## Dlaczego lokalny podgląd pokazuje aktualne produkty?
+
+Pod `127.0.0.1:9292` działa serwer podglądu CLI połączony ze sklepem Shopify. `theme dev` synchronizuje lokalne pliki z motywem deweloperskim, a widoki korzystają z aktualnych danych sklepu: produktów, wariantów, cen i stanów. Shopify przetwarza szablony Liquid przy generowaniu strony.
+
+Po imporcie produktów dane są zapisane w Shopify i mogą pojawić się w podglądzie po odświeżeniu strony. `theme pull` pobiera kod motywu; nie jest potrzebny do pobrania nowych produktów. Repozytoryjny `products.json` służył do przygotowania importu; aktualny katalog wyświetlany na stronie pochodzi z Shopify.
+
+Źródło: [theme dev — podgląd wykorzystujący dane sklepu](https://shopify.dev/docs/api/shopify-cli/theme/theme-dev). Użytkownik zaobserwował obecność nowych produktów w podglądzie i zapytał o mechanizm. Codex podał wyjaśnienie; samodzielne objaśnienie przez użytkownika pozostaje do sprawdzenia.
 
 ## Pomoc i pytania
 
