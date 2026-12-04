@@ -1,0 +1,39 @@
+# Lokalne zmienne środowiskowe — również w katalogach laboratoriów
+.env
+.env.*
+!.env.example
+
+# Dane uwierzytelniające i lokalne ustawienia narzędzi
+.shopify/
+.aws/
+.npmrc
+*.pem
+*.key
+credentials.json
+credentials.*.json
+
+# Zależności i pliki generowane
+node_modules/
+vendor/
+dist/
+coverage/
+__pycache__/
+.venv/
+*.log
+.DS_Store
+
+# Dane lokalnych usług i backupy
+local-data/
+backups/
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+*.wpress
+
+# Przyszłe lokalne pliki WordPress — własne motywy/wtyczki trzymamy poza site/
+woocommerce/site/
+woocommerce/uploads/
+
+# Nie ignorujemy notes.md, evidence/ ani edukacyjnych plików SQL.
+# Eksporty i zrzuty przed commitem wymagają przejrzenia ich zawartości.
