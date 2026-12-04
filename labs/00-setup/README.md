@@ -10,7 +10,7 @@ Codex przygotował instrukcję. Konto, logowanie i poniższe czynności wykonuje
 
 ## Zadanie — około 15–25 minut
 
-1. Otwórz [Shopify Dev Dashboard](https://dev.shopify.com/). Zaloguj się lub przejdź proces rejestracji, jeśli nie masz konta.
+1. Otwórz [Shopify Dev Dashboard](https://dev.shopify.com/). Zaloguj się lub przejdź proces rejestracji, jeśli nie masz konta. Jeśli otrzymasz **401: Brak autoryzacji** z informacją o braku powiązania ze sklepami lub organizacjami, wykonaj krok opisany poniżej i dopiero wróć do tworzenia sklepu.
 2. Przejdź do **Stores → Create store** i wybierz typ **Dev**. Jeśli widzisz inny układ, zanotuj dostępne opcje — nie zgaduj, że zwykły płatny sklep to to samo.
 3. Nadaj roboczą nazwę, np. `lisc-i-doniczka-lab`. Adres może wymagać unikalnego dopisku. Pozostaw feature previews wyłączone. Sklep może być pusty: własny katalog przygotujemy w osobnym ćwiczeniu.
 4. Wybierz ustawienia dostępne w ramach Dev Store i utwórz sklep. Nie uruchamiaj płatnego abonamentu ani zwykłego okresu próbnego sklepu jako zamiennika. Jeśli ekran wymaga opłaty lub karty, zapisz treść komunikatu i wróć z wynikiem.
@@ -20,9 +20,9 @@ Jeśli masz już własny Dev Store do ćwiczeń, możesz sprawdzić go zamiast t
 
 ## Kryteria zaliczenia
 
-- [ ] Mam dostęp do Shopify Admin własnego Dev Store.
-- [ ] Potrafię znaleźć Products i Themes.
-- [ ] Potrafię własnymi słowami rozróżnić Dev Dashboard i Shopify Admin.
+- [x] Mam dostęp do Shopify Admin własnego Dev Store.
+- [x] Potrafię znaleźć Products i Themes.
+- [x] Potrafię własnymi słowami rozróżnić Dev Dashboard i Shopify Admin.
 
 Utworzenie sklepu nie zalicza jeszcze całego punktu 0.3: pozostanie sprawdzenie Klaviyo i późniejszego połączenia motywu.
 
