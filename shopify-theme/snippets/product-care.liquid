@@ -1,0 +1,12 @@
+{% doc %}
+  Wyświetla pielęgnację aktualnego produktu, jeśli została uzupełniona.
+  @example
+  {% render 'product-care' %}
+{% enddoc %}
+
+{% assign care = product.metafields.custom.care_instructions.value %}
+
+{% if care != blank %}
+  <h2>Pielęgnacja</h2>
+  <p>{{ care | escape | newline_to_br }}</p>
+{% endif %}
