@@ -1,0 +1,2 @@
+URL handle,Title,Description,Vendor,Type,Tags,Published on online store,Status,Option1 name,Option1 value,SKU,Price,Inventory tracker,Inventory quantity,Continue selling when out of stock,Fulfillment service,Requires shipping,Charge tax
+lab-import-validation-001,Test importu CSV,Fikcyjny produkt do testu walidacji importu.,Liść i Doniczka,Test importu,learning-lab-import,false,draft,Rozmiar,S,LAB-IMPORT-001,9.99,shopify,1,deny,manual,true,true
