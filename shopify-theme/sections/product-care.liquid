@@ -1,0 +1,33 @@
+{% comment %}
+  Sekcja pielęgnacji dodawana w edytorze szablonu produktu.
+  @example
+  Dodaj sekcję „Pielęgnacja produktu” na stronie produktu.
+{% endcomment %}
+
+{% if section.settings.show_care %}
+  <div class="section section--page-width">
+    {% render 'product-care' %}
+  </div>
+{% endif %}
+
+{% schema %}
+{
+  "name": "t:learning_product_care",
+  "enabled_on": {
+    "templates": ["product"]
+  },
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_care",
+      "label": "t:settings.show",
+      "default": true
+    }
+  ],
+  "presets": [
+    {
+      "name": "t:learning_product_care"
+    }
+  ]
+}
+{% endschema %}
