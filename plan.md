@@ -19,19 +19,23 @@ Punkt wyjścia: [plan w Notion](https://app.notion.com/p/Projekt-E-commerce-42b2
 - [x] Zaimportować 5 produktów i sprawdzić ceny wariantów Monstery.
 - [x] Przetestować Epipremnum: niedostępny M, dostępny S, właściwy wariant w koszyku i przeliczenie ilości.
 - [x] Utworzyć kolekcję „Rośliny zielone” i sprawdzić jej skład: 4 właściwe produkty.
-- [ ] Utworzyć metafield `custom.care_instructions` i zapisać treści dla produktów — następny krok.
-- [ ] Wyświetlić instrukcję pielęgnacji w własnej sekcji/snippet Liquid; obsłużyć pustą wartość i ustawienie w edytorze motywu.
-- [ ] Sprawdzić pozostałe SKU i stany po imporcie; przećwiczyć błędny import.
-- [ ] Sprawdzić stronę kolekcji i automatyczną zmianę składu; dodać nawigację oraz metadata SEO.
-- [ ] Przetestować promocję i pełny zakup przez bramkę testową.
-- [ ] Wyjaśnić relację lokalnego kodu, motywu development i danych sklepu; naszkicować ścieżkę klienta oraz momenty pomiaru.
+- [x] Utworzyć metafield `custom.care_instructions` i zapisać treści dla produktów.
+- [x] Wyświetlić instrukcję pielęgnacji we własnej sekcji/snippet Liquid; obsłużyć pustą wartość i ustawienie w edytorze motywu — użytkownik wdrożył podany kod i potwierdził testy.
+- [x] Sprawdzić pozostałe SKU i stany po imporcie; przećwiczyć błędny import — Codex przygotował CSV, użytkownik odczytał błąd, poprawił i zaimportował.
+- [x] Sprawdzić stronę kolekcji i automatyczną zmianę składu; dodać nawigację oraz metadata SEO.
+- [x] Przetestować promocję i pełny zakup przez bramkę testową; sprawdzić rezerwację zapasów i anulowanie z przywróceniem sztuk.
+- [x] Wyjaśnić relację lokalnego kodu, motywu development/live i wspólnych danych sklepu.
+- [ ] Naszkicować ścieżkę klienta oraz momenty pomiaru; utrwalić samodzielne objaśnienie środowiska.
 
 ## 2. Klaviyo / HTML Email
 
 - [x] Połączyć konta Shopify–Klaviyo i włączyć app embed w motywie.
-- [ ] Sprawdzić synchronizację konkretnego produktu, fikcyjnego profilu i testowego zamówienia; zweryfikować limity konta Free.
-- [ ] Utworzyć listy i segmenty; przećwiczyć zgody i suppression.
-- [ ] Zbudować niewysyłające Welcome, Abandoned Cart/Checkout i Win-back; przetestować warunki wejścia/wyjścia i zakup po porzuceniu.
+- [x] Sprawdzić synchronizację konkretnego produktu, profilu używanego do testów i zamówienia testowego — użytkownik użył własnego adresu, nie fikcyjnego profilu.
+- [ ] Zweryfikować limity konkretnego konta Free.
+- [x] Utworzyć listę `LAB — Newsletter`; przećwiczyć Never subscribed i ręczne suppression.
+- [ ] Potwierdzić wyniki segmentów TEST10 i TEST10 ze zgodą oraz usunięcie ręcznego suppression.
+- [ ] Zbudować niewysyłające Welcome, Abandoned Cart/Checkout i Win-back; przetestować warunki wejścia/wyjścia — Welcome i Checkout przygotowywano według instrukcji, filtr Welcome sprawdzony w podglądzie; Win-back i test kolejki pozostają.
+- [x] Sprawdzić dynamiczny link odzyskiwania checkoutu, zakup testowy po porzuceniu i synchronizację zakupu do Klaviyo — nie oznacza testu rzeczywistej wysyłki flow.
 - [ ] Przygotować responsywny HTML Email: personalizacja, fallbacki, UTM, wypis i testy renderowania.
 - [ ] Omówić KPI, A/B i deliverability: SPF, DKIM, DMARC, bounce.
 
